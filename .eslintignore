@@ -1,0 +1,6 @@
+src/assets/pdffont/*.js
+src/assets/pdffont/*.txt
+public/static/pdffont/*.js
+msyh.base64.txt
+node_modules/
+dist/
