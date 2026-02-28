@@ -2,6 +2,13 @@
 
 一个基于 Vue 3 + Express + MySQL 的零食市场数据分析与可视化平台，帮助用户洞察市场趋势、发现高利润商品、制定经营策略。
 
+## 项目截图
+
+![首页](screenshots/homepage.png)
+![数据分析](screenshots/analysis.png)
+![商品详情](screenshots/detail.png)
+![数据可视化](screenshots/visualization.png)
+
 ## 功能特性
 
 - **数据可视化** - ECharts 图表展示价格分布、销量趋势、利润分析
